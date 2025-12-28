@@ -1,0 +1,100 @@
+<!-- WhatsApp Animated Button -->
+<a href="https://wa.me/92300*******" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+  <span class="ripple"></span>
+  <span class="ripple delay"></span>
+  <i class="fab fa-whatsapp"></i>
+  <span class="notification-dot"></span>
+</a>
+
+<!-- Font Awesome for WhatsApp Icon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* WhatsApp Button Container */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  overflow: visible;
+  text-decoration: none;
+}
+
+/* WhatsApp Icon */
+.whatsapp-float i {
+  font-size: 28px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Ripple Animation */
+.whatsapp-float .ripple {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #25D366;
+  border-radius: 50%;
+  top: 0;
+  left: 0;
+  animation: rippleAnim 1.8s infinite ease-out;
+  z-index: 1;
+  opacity: 0.5;
+}
+
+.whatsapp-float .ripple.delay {
+  animation-delay: 0.9s;
+}
+
+@keyframes rippleAnim {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+/* Red Notification Dot */
+.whatsapp-float .notification-dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 12px;
+  height: 12px;
+  background-color: red;
+  border-radius: 50%;
+  border: 2px solid white;
+  z-index: 3;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive */
+@media only screen and (max-width: 480px) {
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+  }
+
+  .whatsapp-float i {
+    font-size: 24px;
+  }
+
+  .whatsapp-float .notification-dot {
+    width: 10px;
+    height: 10px;
+    top: 4px;
+    right: 4px;
+  }
+}
+</style>
